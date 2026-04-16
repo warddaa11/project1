@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: large;
+}
+header{
+    background-color: white;
+    
+}
+
+header .navbar{
+    background-color: black;
+    padding: 20px 50px;
+    color: white;
+}
+
+header .navbar nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+header .navbar nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+
+
+
+.foot{
+        margin-top: 20px;
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 50px 50px 50px 50px;
+       font-size: 20px;
+        
+        
+    }
+
+    .divv{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .section1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
